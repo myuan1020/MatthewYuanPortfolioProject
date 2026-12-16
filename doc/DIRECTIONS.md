@@ -76,18 +76,18 @@ a few sentences per question would be ideal.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-<!-- TODO: discuss -->
+Yes. Building things from scratch instead of just filling in blank spaces gives a huge boost in understanding the thought process and creativity behind creating a component.
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-<!-- TODO: discuss -->
+Yes, git was extremely confusing to work with but I watche dYouTube tutorials and was able to get everything working  properly.
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-<!-- TODO: discuss -->
+Yes. Creating something from scratch has sparked my creativity in a way that hasen't been experimented with much under the current curriculum.
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
@@ -95,25 +95,27 @@ a few sentences per question would be ideal.
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
 
-<!-- TODO: discuss -->
+I learned how to usegithub, I also learned how to connect things from github to vscode through windows terminal since apparently its a better practice than just uploading the zip file.
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-<!-- TODO: discuss -->
+ - Designed and implemented an Inventory data structure component from scratch
+ - Wrote test cases covering original work
+ - Developed and uploaded through github
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-<!-- TODO: discuss -->
+As someone interested in Data Analytics, understanding data structures and how they're made is a huge step in the next direction for what I may have to work on in the future. I like it more now because I see the creative thought process behind it.
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-<!-- TODO: discuss -->
+Create more Data Structures to practice, my mentors can be my professors and TA's as well as any future employers or coworkers I may have
 
 ## Assignment Advice
 
